@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 196" width="200" height="196" role="img" aria-label="7-Day Money-Back Guarantee">
+  <defs>
+    <radialGradient id="g" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#fbe39a"/><stop offset=".55" stop-color="#d9a93c"/><stop offset="1" stop-color="#a8761c"/></radialGradient>
+    <path id="arcTop" d="M44 96 A56 56 0 0 1 156 96"/>
+  </defs>
+  <polygon fill="url(#g)" points="100.0,8.0 110.4,18.7 123.3,11.1 130.6,24.1 145.0,20.1 148.7,34.5 163.6,34.4 163.5,49.3 177.9,53.0 173.9,67.4 186.9,74.7 179.3,87.6 190.0,98.0 179.3,108.4 186.9,121.3 173.9,128.6 177.9,143.0 163.5,146.7 163.6,161.6 148.7,161.5 145.0,175.9 130.6,171.9 123.3,184.9 110.4,177.3 100.0,188.0 89.6,177.3 76.7,184.9 69.4,171.9 55.0,175.9 51.3,161.5 36.4,161.6 36.5,146.7 22.1,143.0 26.1,128.6 13.1,121.3 20.7,108.4 10.0,98.0 20.7,87.6 13.1,74.7 26.1,67.4 22.1,53.0 36.5,49.3 36.4,34.4 51.3,34.5 55.0,20.1 69.4,24.1 76.7,11.1 89.6,18.7"/>
+  <circle cx="100" cy="98" r="72" fill="#2c2a26"/>
+  <circle cx="100" cy="98" r="66" fill="none" stroke="#e8c46a" stroke-width="1.6"/>
+  <text font-family="Georgia,serif" font-size="12" font-weight="700" fill="#f3d27a" letter-spacing="2"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">SATISFACTION</textPath></text>
+  <text x="100" y="100" text-anchor="middle" font-family="Georgia,serif" font-size="36" font-weight="700" fill="#f6d77f">100%</text>
+  <path d="M10 108 L190 108 L180 123 L190 138 L10 138 L20 123 Z" fill="#b3262c"/>
+  <text x="100" y="128" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="800" fill="#fff" textLength="150" lengthAdjust="spacingAndGlyphs">7-DAY MONEY-BACK</text>
+  <text x="100" y="158" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="800" fill="#f3d27a" letter-spacing="2.5">GUARANTEE</text>
+</svg>
